@@ -1,0 +1,29 @@
+html {
+  scroll-behavior: smooth;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary-dark: #1a3a5a; /* Dark Blue */
+  --color-primary-light: #e0f2f7; /* Light Blue */
+  --color-secondary-dark: #334e68; /* Desaturated Dark Blue */
+  --color-secondary-light: #f0f4f8; /* Very Light Grey Blue */
+  --color-accent: #f7931e; /* Orange */
+  --color-accent-dark: #e67e22; /* Darker Orange */
+  --color-text-dark: #333333;
+  --color-text-light: #555555;
+  --color-background-light: #e0f2f7; /* Light Blue, matching a softer look */
+  --color-background-dark: #f9f9f9;
+  --color-accent-red-hover: #FFC107;
+}
+
+/* Optional: Apply colors globally if needed, though Tailwind classes are preferred */
+/*
+body {
+  color: var(--color-text-dark);
+  background-color: var(--color-background-light);
+}
+*/
